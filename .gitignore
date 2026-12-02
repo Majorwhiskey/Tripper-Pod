@@ -2,3 +2,11 @@
 .pio/
 .vscode/
 __pycache__/
+local.properties
+.gradle/
+android/**/build/
+*.apk
+*.aab
+.idea/
+*.iml
+
