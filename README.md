@@ -14,7 +14,7 @@ the board (`docs/bench-test.md`). Step 1 (Android app) in progress on a separate
 |---|---|
 | `android/` | Kotlin companion app |
 | `firmware/` | ESP32-S3 firmware (PlatformIO) |
-| `hardware/` | schematic, BOM (`hardware/BOM.md`, draft), enclosure |
+| `hardware/` | BOM (`hardware/BOM.md`, draft), KiCad PCB (`hardware/kicad/`), enclosure |
 | `docs/protocol.md` | BLE protocol v1 spec |
 | `docs/test-vectors.json` | byte-exact packets shared by app and firmware tests |
 | `docs/decisions.md` | decision log |

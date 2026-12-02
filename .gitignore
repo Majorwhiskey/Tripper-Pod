@@ -10,3 +10,9 @@ android/**/build/
 .idea/
 *.iml
 
+# KiCad
+*-backups/
+*.lck
+fp-info-cache
+_autosave-*
+*.kicad_prl
